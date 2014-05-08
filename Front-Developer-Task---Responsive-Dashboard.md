@@ -1,0 +1,21 @@
+Implement responsive dashboard as illustrated on the screens below. It is desirable solution is based on [Bootstrap v3.1+](http://getbootstrap.com/)
+
+Large screen
+-------------
+![](http://boutsourcing.github.io/images/tasks/front/responsive-dashboard/01-web.png)
+
+Tablet
+-------
+![](http://boutsourcing.github.io/images/tasks/front/responsive-dashboard/02-tab.png)
+
+Small tablet
+------------
+![](http://boutsourcing.github.io/images/tasks/front/responsive-dashboard/03-tab-small.png)
+
+Mobile landscape
+----------------
+![](http://boutsourcing.github.io/images/tasks/front/responsive-dashboard/04-mobile-lendscape.png)
+
+Mobile portrait
+---------------
+![](http://boutsourcing.github.io/images/tasks/front/responsive-dashboard/05-mobile-portrait.png)
