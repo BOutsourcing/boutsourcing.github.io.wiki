@@ -1,0 +1,1 @@
+[Front developer tasks](https://github.com/BOutsourcing/boutsourcing.github.io/wiki/Front-Developer-Tasks)
