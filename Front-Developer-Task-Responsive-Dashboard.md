@@ -1,4 +1,4 @@
-Implement responsive dashboard as illustrated on the screens below. It is desirable solution is based on [Bootstrap v3.1+](http://getbootstrap.com/)
+The images are representing required page views on different screen resolutions. Implement such responsive dashboard in HTML/CSS as illustrated on the screens below. It is desirable that solution is based on [Bootstrap v3.1+](http://getbootstrap.com/)
 
 Large screen
 -------------
