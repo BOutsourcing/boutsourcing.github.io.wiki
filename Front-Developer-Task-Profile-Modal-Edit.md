@@ -1,4 +1,4 @@
-Implement in HTML/CSS view profile page with edit form in a modal as illustrated on the screens below. It is desirable solution is based on [Bootstrap v3.1+](http://getbootstrap.com/)
+Implement in HTML/CSS view profile page with edit form in a modal as illustrated on the screens below. It is desirable that solution is based on [Bootstrap v3.1+](http://getbootstrap.com/)
 
 View profile
 ------------
