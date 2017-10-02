@@ -1,4 +1,4 @@
-The images are representing required page views on different screen resolutions. Implement such responsive dashboard in HTML/CSS as illustrated on the screens below. It is desirable that solution is based on [Webcomponents](https://www.webcomponents.org/). Other solutions are also acceptable (Bootstrap, Polymer, pure javascript html css...).
+The images are representing required page views on different screen resolutions. Implement such responsive dashboard in HTML/CSS as illustrated on the screens below. It is desirable that solution is based on [Webcomponents](https://www.webcomponents.org/). Other solutions are also acceptable ([Bootstrap](http://getbootstrap.com/), [Polymer](https://www.polymer-project.org/), pure JS HTML CSS...).
 
 Large screen
 -------------
