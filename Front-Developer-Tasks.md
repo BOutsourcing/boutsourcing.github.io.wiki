@@ -1,4 +1,4 @@
-Solutions should be sent to hr@boutsourcing.com with your CV
+Please implement solutions to at least two of the listed tasks:
 
 1. [Responsive Dashboard](https://github.com/BOutsourcing/boutsourcing.github.io/wiki/Front-Developer-Task-Responsive-Dashboard)
 2. [Kanban drag n drop](https://github.com/BOutsourcing/boutsourcing.github.io/wiki/Front-Developer-Task-Drag-n-Drop-Kanban)
