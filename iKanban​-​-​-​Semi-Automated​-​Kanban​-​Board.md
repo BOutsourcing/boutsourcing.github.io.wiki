@@ -1,6 +1,6 @@
 # iKanban - Semi-Automated Kanban Board
 
-Band of IoT devices invaded our application and created confusion and chaos in the Project camp. Team Lead started working on a program that will automatically solve all these issues, but he was pulled to different tasks. To resolve the problem, as quickly as possible, Team Lead appointed you to finish his iKanban board which will be used to track task progress and bring back peace and order in the Project camp.
+Band of IoT devices invaded our application and created confusion and chaos in the Project camp. Team Lead started working on a program that will automatically solve all these issues, but he was engaged in a different task. To resolve the problem, as quickly as possible, Team Lead appointed you to finish his iKanban board which will be used to track task progress and bring back peace and order in the Project camp.
 
 Should you choose to accept this task your mission will be to:
 - implement semi-automated iKanban board with drag n drop functionality as illustrated on the screens below
@@ -12,7 +12,7 @@ Should you choose to accept this task your mission will be to:
 It is desirable that GUI solution is based on [Webcomponents](https://www.webcomponents.org/). Other solutions are also acceptable ([Bootstrap](http://getbootstrap.com/), [Polymer](https://www.polymer-project.org/), pure JS HTML CSS...).
 
 ### Task at hand
-Backlog list is filled with Tasks ​every ​8 ​seconds.  
+Backlog list is filled with Tasks every ​8 ​seconds.  
 Tasks ​are ​generated ​automatically ​with ​name ​“Task ​- ​current ​date ​time”.
 
 You ​are ​responsible ​to ​choose ​a task ​from ​the ​backlog ​and ​move ​it ​to ​the ​ToDo ​list ​(drag-drop).  
