@@ -21,7 +21,7 @@ Once the task ​is ​placed ​on ​ToDo ​list, ​further ​development �
 iRobots ​are ​informed ​every ​second ​about ​free ​tasks ​in ​ToDo ​list.  
 First ​iRobot ​that ​is ​free ​should ​take ​the ​task, ​and ​move ​it ​to ​the ​InProgress ​list.  
 
-iRobot ​definition ​of ​work ​time ​per ​task ​is ​defined in seconds ​by ​random ​number ​from ​the ​first ​12 ​numbers ​from ​Fibonacci ​sequence.
+iRobot ​definition ​of ​work ​time ​per ​task ​is ​defined in seconds ​by ​random ​number ​from ​the ​first ​12 ​numbers ​from ​Fibonacci ​sequence.  
 Once ​iRobot ​finishes ​the ​task, ​task ​should ​be ​moved ​to ​the ​Done ​list.  
 
 There ​should ​be ​at ​least ​4 ​iRobots.  
