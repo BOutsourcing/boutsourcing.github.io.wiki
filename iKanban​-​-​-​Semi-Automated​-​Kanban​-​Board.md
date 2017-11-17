@@ -25,3 +25,5 @@ iRobot ​definition ​of ​work ​time ​per ​task ​is ​defined in se
 Once ​iRobot ​finishes ​the ​task, ​task ​should ​be ​moved ​to ​the ​Done ​list.  
 
 There ​should ​be ​at ​least ​4 ​iRobots.  
+
+May the iRobots be with you!
